@@ -590,3 +590,32 @@ html {
 .doctors .doctor-card:first-child {
   grid-column: 1 / -1;
 }
+/* ===== カードの中の症状 ===== */
+.service-label {
+  margin-top: 14px !important;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem !important;
+  font-weight: 700;
+  color: var(--green);
+}
+.service-symptoms {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 0;
+  font-size: 0.92rem;
+}
+.service-symptoms li {
+  position: relative;
+  padding: 3px 0 3px 1.2em;
+}
+.service-symptoms li::before {
+  content: "";
+  position: absolute;
+  left: 0.15em;
+  top: 0.85em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+}
